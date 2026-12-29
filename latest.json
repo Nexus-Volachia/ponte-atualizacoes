@@ -1,10 +1,10 @@
 {
-  "version": "1.27.1",
-  "file": "app-1.27.1.asar",
-  "sha256": "ceccb2286693ff950d8656c96253be5918ccdf8352d4b46e31fa1974238f7ffa",
-  "size": 1907522,
+  "version": "1.27.2",
+  "file": "app-1.27.2.asar",
+  "sha256": "74ff1cd1b5b6ee60e2369fc1412350f587e5dc513037195fa44eb72f4d446591",
+  "size": 1925211,
   "requiresBundle": "1.2.0",
-  "notes": "Correção: a página Produtos e anúncios voltou a abrir. Um anúncio de catálogo com situação de disputa desconhecida travava a lista quando ficava num grupo de anúncios iguais. Agora um anúncio com dado inesperado nunca derruba a lista inteira.",
+  "notes": "Promoções do produto renovadas: cada promoção mostra a % de desconto, o preço normal e o da promoção, o valor descontado, quanto você recebe (com a tarifa do ML para aquele preço e o frete), quanto recebe hoje sem promoção, o lucro comparado com hoje, quem paga o desconto nas campanhas co-participadas, as datas e horas de início e fim, o tempo que falta e o prazo para aceitar. Dá para digitar o preço ou a %, as contas mudam na hora e a Ponte avisa antes de entrar numa promoção com prejuízo. O desconto próprio ganhou campo de %, botões de duração (3, 7, 15 e 30 dias) e a mesma conta completa. As promoções encerradas também aparecem.",
   "installerUrl": "https://github.com/DreenWolks/ponte-atualizacoes/releases",
-  "publishedAt": "2026-12-17T15:36:15.851Z"
+  "publishedAt": "2026-12-29T18:26:37.694Z"
 }
